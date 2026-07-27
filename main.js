@@ -6,6 +6,7 @@ const createWindow = () => {
   const win = new BrowserWindow({
     width: 800,
     height: 600,
+    frame: false,
     webPreferences: {
         preload: path.join(__dirname, 'preload.js')
     }
@@ -16,6 +17,9 @@ const createWindow = () => {
 
 app.whenReady().then(() => {
   ipcMain.handle('ping', () => 'pong')
+  ipcMain.handle('close-app', () => {
+    app.quit()
+  })
   createWindow()
 
   app.on('activate', () => {

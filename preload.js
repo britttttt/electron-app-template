@@ -6,3 +6,7 @@ contextBridge.exposeInMainWorld('versions', {
     electron: () => process.versions.electron,
     ping: ()=> ipcRenderer.invoke('ping')
 })
+
+contextBridge.exposeInMainWorld('windowControls', {
+    closeApp: () => ipcRenderer.invoke('close-app')
+})
