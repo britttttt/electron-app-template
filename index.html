@@ -7,17 +7,20 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
   <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
   <title>Hello from Electron renderer!</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div class="title-bar">
-    <div class="title">My App</div>
-    <button id="close-btn">&times;</button>
+  <div class="container">
+    <div class="title-bar">
+      <button class="button" id="close-btn">&times;</button>
+    </div>
+
+    <h1>Time Tracker</h1>
+    <div class="footer">
+      <p id="info"></p>
+    </div>
   </div>
-  
-  <h1>Hello from Electron renderer!</h1>
-  <p>👋</p>
-  <p id="info"></p>
 </body>
 <script src="./renderer.js"></script>
 
