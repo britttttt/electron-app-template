@@ -1,74 +1,75 @@
 body {
     background-color: rgba(198, 213, 129, 0.773);
     color: beige;
-  margin: 0;
-  position: relative;
+    margin: 0;
+    position: relative;
     flex-direction: column;
-  min-height: 100vh;
-  width: 100vw;
+    min-height: 100vh;
+    width: 100vw;
 }
 
 
 
 .container {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  align-content: stretch;
-  gap: 8px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: stretch;
+    gap: 8px;
 }
 
 .footer {
     text-align: center;
+    width: 100%;
 }
 
 
 .button {
-  width: auto;
-  height: 55px;
-  background: #d4af37;
-  color: #1a1a2e;
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  text-transform: uppercase;
-  border-radius: 11px;
-  border-style: none;
-  padding: 12px 24px;
-  transition: all 0.3s ease;
-  cursor: pointer;
-  display: inline-flex;
-  user-select: auto;
-  position: relative;
-  overflow: hidden;
-  align-items: center;
-  justify-content: center;
-  line-height: 1;
-  -webkit-app-region: no-drag;
+    width: auto;
+    height: 55px;
+    background: #d4af37;
+    color: #1a1a2e;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 11px;
+    border-style: none;
+    padding: 12px 24px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: inline-flex;
+    user-select: auto;
+    position: relative;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    -webkit-app-region: no-drag;
 }
 
 .button:hover {
-  transform: translateY(-3px);
-  background: #3d5a0c;
-  color: #ffffff;
+    transform: translateY(-3px);
+    background: #3d5a0c;
+    color: #ffffff;
 }
 
 .button:active {
-  transform: scale(0.96);
+    transform: scale(0.96);
 }
 
 .bottom-right {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 8px;
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
 }
 
 .title-bar {
-  -webkit-app-region: drag;
+    -webkit-app-region: drag;
 }
