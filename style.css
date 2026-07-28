@@ -1,8 +1,14 @@
 body {
     background-color: rgba(198, 213, 129, 0.773);
     color: beige;
+  margin: 0;
+  position: relative;
     flex-direction: column;
+  min-height: 100vh;
+  width: 100vw;
 }
+
+
 
 .container {
   display: flex;
@@ -15,9 +21,9 @@ body {
 }
 
 .footer {
-    align-self: flex-end;
-
+    text-align: center;
 }
+
 
 .button {
   width: auto;
@@ -29,8 +35,8 @@ body {
   font-weight: 600;
   text-transform: uppercase;
   border-radius: 11px;
+  border-style: none;
   padding: 12px 24px;
-  box-shadow: 2px 6px 12px 0px rgba(0,0,0,0.20);
   transition: all 0.3s ease;
   cursor: pointer;
   display: inline-flex;
@@ -40,14 +46,29 @@ body {
   align-items: center;
   justify-content: center;
   line-height: 1;
+  -webkit-app-region: no-drag;
 }
 
 .button:hover {
   transform: translateY(-3px);
-  background: #e94560;
+  background: #3d5a0c;
   color: #ffffff;
 }
 
 .button:active {
   transform: scale(0.96);
+}
+
+.bottom-right {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.title-bar {
+  -webkit-app-region: drag;
 }

@@ -7,6 +7,9 @@ const createWindow = () => {
     width: 800,
     height: 600,
     frame: false,
+    hasShadow: false,
+    movable: true,
+    roundedCorners: true,
     webPreferences: {
         preload: path.join(__dirname, 'preload.js')
     }
